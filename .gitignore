@@ -1,0 +1,27 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+env/
+
+# Environment variables
+.env
+
+# LlamaIndex / vector storage
+storage/
+
+# Data files (optional - remove if you want to keep data)
+# data/
+
+# OS generated files
+.DS_Store 
+
+Thumbs.db
+
+# Logs
+*.log
