@@ -1,0 +1,3 @@
+Artificial Intelligence (AI) is the simulation of human intelligence in machines.
+Cosine similarity is used to measure similarity between two vectors.
+RAG stands for Retrieval-Augmented Generation.
